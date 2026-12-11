@@ -9,7 +9,7 @@
 
 Sistema de punta a punta que decide, en el momento de autorizar una transferencia, si aprobarla, pedir una verificación o retener los fondos para un analista. Combina un modelo explicable con un umbral elegido por su resultado económico, una API con historial causal calculado desde la base de datos y una plataforma web para Operaciones, Riesgo, Recursos Humanos y Marketing. Todo se levanta con un solo comando.
 
-![Inicio de la plataforma](docs/img/inicio.png)
+![Recorrido por la plataforma: simulador, cola de alertas, escenarios económicos y monitoreo](docs/img/demo.gif)
 
 ## Resultados
 

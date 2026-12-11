@@ -9,7 +9,7 @@
 
 An end-to-end system that decides, at authorization time, whether to approve a mobile-wallet transfer, ask for step-up verification, or hold the funds for an analyst. It combines an explainable model with a cost-based decision threshold, a stateless API that computes a causal 168-hour destination history from the database, and a web platform for Operations, Risk, HR and Marketing. One command brings it all up.
 
-![Platform home](docs/img/inicio.png)
+![Platform walkthrough: simulator, alert queue, economic scenarios and monitoring](docs/img/demo.gif)
 
 ## Results
 
